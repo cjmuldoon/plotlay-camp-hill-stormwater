@@ -30,11 +30,15 @@ In the illustrative yard (made-up ground falling 1 in 50, a house and fences), a
 | `data/run.csv` | The run, pipe by pipe: diameter, length, inverts, grade, full capacity, cover |
 | `data/storms.csv` | The three bursts against the 600 mm pipe |
 | `data/overflow_path.geojson` | The 10% AEP overflow's path over the ground |
+| `data/camp_hill_stormwater_wkt.csv` | The pipes, pits and the overflow path as a CSV with WKT, for Azure Maps in Power BI or Excel (key: `key`, the council's asset id) |
+| `data/camp_hill_stormwater.topojson` | The same as TopoJSON |
 | `data/numbers.json` | The inputs (catchment, runoff coefficient, time of concentration, rainfall depths) and the results |
 | `visuals/` | The long section, the three hydrographs, the yard with a solid and a slatted fence, and the map, made in Plotlay |
 | `scripts/check_numbers.py` | Recounts the capacities and the storms from `run.csv` and `numbers.json` with the standard library only, separately from Plotlay (the overflow volumes agree within 1%: it steps every second, Plotlay every minute) |
 | `scripts/dem.py` | Reads ground heights for a box from Plotlay's terrain tiles (Terrarium-encoded WebP) |
 | `scripts/catchment.py` | Traces the catchment above a point on those heights: hollows filled, then steepest descent |
+
+In Power BI, load `camp_hill_stormwater_wkt.csv` into Azure Maps (or Icon Map): pipes and the path are lines and pits are points, which the Shape Map does not draw. `run.csv` joins on `asset` = `key`.
 
 ## How the numbers were made
 
