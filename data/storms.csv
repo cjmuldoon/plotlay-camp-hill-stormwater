@@ -1,0 +1,4 @@
+storm,rain_mm_30min,peak_ls,pipe_full_ls,full,full_after_min,over_ground_m3,over_ground_min,runoff_m3
+"50% AEP burst, 30 minutes (31.0 mm)",31.0,836,1119,False,,0,0,1504
+"10% AEP burst, 30 minutes (49.8 mm)",49.8,1343,1119,True,8.33,292,23,2417
+"2% AEP burst, 30 minutes (66.8 mm)",66.8,1801,1119,True,6.21,975,27,3242

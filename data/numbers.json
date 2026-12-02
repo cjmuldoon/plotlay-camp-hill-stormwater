@@ -1,0 +1,91 @@
+{
+ "place": "Camp Hill, Brisbane",
+ "catchment": {
+  "at": "N19000104 (top of the 600 mm pipe N19000107)",
+  "area_ha": 6.47,
+  "longest_m": 397,
+  "top_m": 59.2,
+  "at_m": 34.1,
+  "c": 0.75,
+  "tc_min": 10
+ },
+ "pipe": {
+  "asset": "N19000107",
+  "dia_mm": 600,
+  "grade_pc": 3.32,
+  "capacity_ls": 1119
+ },
+ "ifd": {
+  "source": "Bureau of Meteorology 2016 design rainfall IFDs, -27.4965, 153.0840 (grid cell -27.4875, 153.0875)",
+  "aep10": {
+   "d30": 49.8,
+   "d60": 64.8
+  },
+  "aep2": {
+   "d30": 66.8
+  },
+  "ey1": {
+   "d30": 27.3
+  },
+  "aep50": {
+   "d30": 31
+  }
+ },
+ "storms": {
+  "aep50": {
+   "label": "50% AEP burst, 30 minutes (31.0 mm)",
+   "peak_ls": 836,
+   "full": false,
+   "full_at": null,
+   "overflow_m3": 0,
+   "overflow_min": 0,
+   "runoff_m3": 1504
+  },
+  "aep10": {
+   "label": "10% AEP burst, 30 minutes (49.8 mm)",
+   "peak_ls": 1343,
+   "full": true,
+   "full_at": 8.33,
+   "overflow_m3": 292,
+   "overflow_min": 23,
+   "runoff_m3": 2417
+  },
+  "aep2": {
+   "label": "2% AEP burst, 30 minutes (66.8 mm)",
+   "peak_ls": 1801,
+   "full": true,
+   "full_at": 6.21,
+   "overflow_m3": 975,
+   "overflow_min": 27,
+   "runoff_m3": 3242
+  }
+ },
+ "overland": {
+  "from": "N19000104",
+  "volume_m3": 292,
+  "length_m": 148,
+  "ponds": [
+   {
+    "depth": 0.12,
+    "area": 133,
+    "volume": 8
+   },
+   {
+    "depth": 0.46,
+    "area": 1474,
+    "volume": 285
+   }
+  ]
+ },
+ "yard": {
+  "solid": {
+   "id": "a_mx5zjblhdxgcu",
+   "label": "House",
+   "depth": 0.46,
+   "over": 0.31,
+   "inside": true
+  },
+  "note": "an illustrative yard: made-up ground and buildings"
+ },
+ "note": "Indicative only: worked out from the levels, sizes, rainfall and methods shown, and only as good as they are. Not a drainage design: a drainage engineer designs and certifies stormwater to the council’s requirements and Australian Rainfall and Runoff. A scenario, not a forecast."
+}
